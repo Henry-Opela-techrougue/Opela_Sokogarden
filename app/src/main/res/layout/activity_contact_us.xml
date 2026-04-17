@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ContactUsActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To contact us: "
+            android:textStyle="bold"
+            android:drawableStart="@drawable/outline_call_24"
+            android:textSize="24sp"
+            android:layout_marginTop="30sp"
+            android:textColor="@color/black"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Contact Us"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:background="@drawable/shape1"
+            android:id="@+id/contact_us"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30sp"
+            android:text="To sms us for info:"
+            android:textSize="24sp"
+            android:drawableStart="@drawable/outline_business_messages_24"
+            android:textColor="@color/black"
+            android:textStyle="bold"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send an sms to us"
+            android:textSize="24sp"
+            android:textColor="@color/white"
+            android:background="@drawable/shape1"
+            android:id="@+id/sms"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="To send an sms via Whatsapp:"
+            android:layout_marginTop="30sp"
+            android:drawableStart="@drawable/outline_conversation_24"
+            android:textSize="24sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send us an sms vis whatsapp"
+            android:textSize="24sp"
+            android:textColor="@color/white"
+            android:background="@drawable/shape1"
+            android:id="@+id/whatsapp"/>
+
+
+
+
+    </LinearLayout>
+
+</ScrollView>
